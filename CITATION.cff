@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the associated article."
+title: "Post-Disaster Preliminary Damage Assessment from Turkish Social Media Texts Using Measurement-Free Structural Damage Catalogs: supplementary material"
+type: dataset
+license: CC-BY-4.0
+repository-code: "https://github.com/TarkanAI/post-disaster-damage-assessment-turkish-text"
+authors:
+  - family-names: "Karaçay"
+    given-names: "Tarkan"
+    affiliation: "Eskişehir Osmangazi University"
+  - family-names: "Özbaşaran"
+    given-names: "Hakan"
+    affiliation: "Eskişehir Osmangazi University"
+keywords:
+  - "post-disaster damage assessment"
+  - "structural damage catalog"
+  - "Turkish text classification"
+  - "BERTurk"
+  - "large language models"
+  - "crisis informatics"
+preferred-citation:
+  type: article
+  title: "Post-Disaster Preliminary Damage Assessment from Turkish Social Media Texts Using Measurement-Free Structural Damage Catalogs"
+  authors:
+    - family-names: "Karaçay"
+      given-names: "Tarkan"
+    - family-names: "Özbaşaran"
+      given-names: "Hakan"
+  # fill in after publication:
+  # journal: "[journal]"
+  # year: [year]
+  # doi: "[DOI]"
