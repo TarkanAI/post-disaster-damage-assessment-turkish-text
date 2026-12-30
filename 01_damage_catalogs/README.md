@@ -19,7 +19,7 @@
 | Façade elements | No damage | Slight cracks and separations | Partial falling, separations at the connection points | Falling of a large portion | Falling of nearly all |
 | Base connections | No damage | Slight loosening of the anchor bolt may be present | Pronounced deformation of the anchor bolts, rupture of some | Rupture of most anchor bolts, separation at the foundation–column connection | Rupture of nearly all, complete loss of structural stability |
 
-## Table S2. Fire structural damage catalog (14 building elements)
+## Table S2. Fire structural damage catalog (13 building elements)
 
 | Building element | 1 – Undamaged/Negligible | 2 – Slight Damage | 3 – Moderate Damage | 4 – Heavy Damage | 5 – Collapse/Imminent Collapse |
 | --- | --- | --- | --- | --- | --- |
@@ -34,7 +34,6 @@
 | Corner connections | No color change, no separation | Slight color change, very slight separations | Pronounced color change, pronounced separations | Intense color change, full separation | Extreme color change, complete separation, loss of connection |
 | Roof | No color change, no damage | Slight color change, small cracks in timber elements | Pronounced color change, partial burning, displacement of the roof covering | Intense color change, widespread burning, partial collapse | Extreme color change, complete burning or collapse |
 | Chimneys | No color change, no cracks | Slight color change, fine cracks | Pronounced color change, wide cracks, small pieces falling | Intense color change, partial collapse | Extreme color change, complete collapse |
-| Walls | No color change, no cracks | Slight color change, fine cracks | Pronounced color change, wide cracks, surface spalling | Intense color change, very wide cracks, partial collapse | Extreme color change, collapse of most or all of the walls |
 | Shear walls | No color change, no damage | Slight color change, fine cracks | Reddish color, clearly visible cracks, surface spalling | Gray-white color, wide cracks, rebar buckling, buckling | Yellowish-white color, section loss, loss of vertical load-carrying capacity, widespread buckling |
 | Balconies | No color change, no damage | Slight color change, fine cracks | Reddish color, clearly visible cracks, surface spalling | Intense color change, partial collapse | Extreme color change, complete collapse |
 
